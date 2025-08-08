@@ -10,6 +10,7 @@ import {
   Home,
   Product,
   Products,
+  AIProductsPage,
   AboutPage,
   ContactPage,
   Cart,
@@ -29,6 +30,7 @@ root.render(
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/product" element={<Products />} />
+          <Route path="/ai-products" element={<AIProductsPage />} />
           <Route path="/product/:id" element={<Product />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/contact" element={<ContactPage />} />
